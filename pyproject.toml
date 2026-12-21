@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dta"
+version = "0.1.0"
+description = "Training-free atomic action segmentation in manipulation videos"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "opencv-python-headless"]
+
+[project.optional-dependencies]
+eval = [
+    "huggingface_hub>=1",
+    "pyarrow",
+    "roboatom @ git+https://github.com/Sage-PhysicalAI/RoboAtom.git",
+]
+test = ["pytest", "dta[eval]"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "scripts"]
