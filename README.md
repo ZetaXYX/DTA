@@ -9,7 +9,7 @@ DTA estimates the number of atomic actions and their boundaries from a single vi
 
 ### Documentation in Chinese
 
-- [DTA v1 experiment report](docs/DTA_experience.pdf) covers both benchmarks and illustrates keyframe selection on a human demonstration.
+- [Experiment report](docs/DTA_experience.pdf) compares DTA_v1 and DTA_v2 on RoboAtom-Bench and WGO-Bench on page 1. Pages 2–4 show the original human demonstration.
 - [Downstream experiment design](docs/DESIGN.md) outlines proposed tests for video compression, action descriptions, planning, failure localization and skill learning.
 
 ## Run on a video
